@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Peta Interaktif dan Batas Wilayah Geografis Kabupaten Banyuwangi: Selat Bali di Timur, Samudra Hindia di Selatan, Gunung Raung di Barat, dan Situbondo di Utara.">
+  <title>Peta Wilayah & Geografis Banyuwangi | The Sunrise of Java</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/emblem-banyuwangi.svg">
+</head>
+<body>
+
+  <!-- =========================================================================
+       NAVBAR (STICKY & BLUR EFFECT)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Banyuwangi">
+        <img src="images/emblem-banyuwangi.svg" alt="Logo Blambangan" class="brand-emblem">
+        <div class="brand-text">
+          <span class="brand-title">BANYUWANGI</span>
+          <span class="brand-subtitle">The Sunrise of Java</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Utama -->
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="sejarah.html" class="nav-link">Sejarah</a></li>
+          <li><a href="tradisi.html" class="nav-link">Tradisi & Budaya</a></li>
+          <li><a href="spot-jempolan.html" class="nav-link">Spot Unggulan</a></li>
+          <li><a href="peta.html" class="nav-link active">Peta Wilayah</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Pembuat</a></li>
+        </ul>
+      </nav>
+
+      <!-- Aksi Navigasi (Audio Status & Mobile Toggle) -->
+      <div class="nav-actions">
+        <button class="btn-nav-audio" id="navAudioBtn" title="Kendali Musik Latar">
+          <span class="nav-audio-icon">🔈</span>
+          <span class="nav-audio-text">Putar BGM</span>
+        </button>
+        <button class="nav-toggle-btn" id="navToggleBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       PAGE HEADER SECTION
+       ========================================================================= -->
+  <main>
+    <section class="section" style="padding-top: 60px; padding-bottom: 20px;">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge gold">Geografi & Tata Ruang</div>
+          <h1 class="section-title">Peta Interaktif &amp; <span class="text-gold-gradient">Batas Wilayah Banyuwangi</span></h1>
+          <p class="section-desc">
+            Menempati posisi tapak kuda di semenanjung paling timur Pulau Jawa. Jelajahi peta digital interaktif 
+            dan pelajari batas-batas maritim serta jajaran pegunungan vulkanik yang mengelilingi Kabupaten Banyuwangi.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/gajah-oling.svg" alt="Ornamen Batik Gajah Oling" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <!-- =====================================================================
+             SECTION PETA INTERAKTIF + SIDEBAR BATAS WILAYAH
+             ===================================================================== -->
+        <div class="map-interactive-section">
+          
+          <!-- Area Peta Google Maps Terpadu -->
+          <div class="map-viewport-wrapper">
+            <!-- Toolbar Pilihan Titik Cepat -->
+            <div class="map-toolbar">
+              <span class="map-toolbar-title">📍 Fokuskan Peta ke Titik:</span>
+              <div class="map-chips">
+                <button class="map-chip active" data-location="pusat">Pusat Kota (Sri Tanjung)</button>
+                <button class="map-chip" data-location="ijen">Kawah Ijen</button>
+                <button class="map-chip" data-location="alaspurwo">TN Alas Purwo</button>
+                <button class="map-chip" data-location="pulaumerah">Pulau Merah</button>
+                <button class="map-chip" data-location="djawatan">De Djawatan</button>
+                <button class="map-chip" data-location="bangsring">Bangsring</button>
+                <button class="map-chip" data-location="ketapang">Pelabuhan Ketapang</button>
+              </div>
+            </div>
+
+            <!-- Iframe Peta Google Maps Responsif -->
+            <div class="map-iframe-container">
+              <iframe 
+                id="banyuwangiMapIframe"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.8787968430737!2d114.36648731478144!3d-8.21491709408669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd1548170d7aaab%3A0xe54d68249fc31a1b!2sTaman%20Sri%20Tanjung!5e0!3m2!1sid!2sid!4v1689000000000!5m2!1sid!2sid" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade" 
+                title="Peta Interaktif Layar Penuh Kabupaten Banyuwangi">
+              </iframe>
+            </div>
+
+            <div style="padding: 14px 22px; background: rgba(11, 15, 25, 0.95); border-top: 1px solid var(--border-glass); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 0.82rem; color: var(--color-text-muted);">
+              <span>💡 Klik tombol di atas untuk mengalihkan titik lokasi peta secara dinamis. Anda juga dapat memperbesar (zoom) atau menggeser peta secara bebas.</span>
+              <a href="https://maps.google.com/?q=Kabupaten+Banyuwangi" target="_blank" rel="noopener noreferrer" style="color: var(--color-gold-light); font-weight: 600;">
+                Buka di Tab Baru ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Sidebar Panel Batas Wilayah Geografis -->
+          <aside class="boundary-sidebar">
+            
+            <!-- Panel Batas Wilayah 4 Arah Mata Angin -->
+            <div class="boundary-card">
+              <h3 class="boundary-card-title">
+                <span>🧭</span>
+                <span>Batas Wilayah Geografis</span>
+              </h3>
+
+              <!-- Timur -->
+              <div class="boundary-item">
+                <span class="boundary-dir">➡️ Sebelah Timur</span>
+                <div class="boundary-name">Selat Bali</div>
+                <p class="boundary-desc">
+                  Membentang memisahkan Pulau Jawa dan Pulau Bali. Menjadi urat nadi transportasi nasional 
+                  melalui penyeberangan feri tersibuk: Pelabuhan Ketapang (Banyuwangi) – Pelabuhan Gilimanuk (Jembrana, Bali).
+                </p>
+              </div>
+
+              <!-- Selatan -->
+              <div class="boundary-item">
+                <span class="boundary-dir">⬇️ Sebelah Selatan</span>
+                <div class="boundary-name">Samudra Hindia</div>
+                <p class="boundary-desc">
+                  Garis pantai samudra lepas yang eksotis dengan palung laut dalam dan ombak surfing kelas dunia. 
+                  Menampung dua kawasan konservasi rimba raya: TN Alas Purwo dan TN Meru Betiri (Teluk Hijau).
+                </p>
+              </div>
+
+              <!-- Barat -->
+              <div class="boundary-item">
+                <span class="boundary-dir">⬅️ Sebelah Barat</span>
+                <div class="boundary-name">Gunung Raung, Bondowoso &amp; Jember</div>
+                <p class="boundary-desc">
+                  Dikelilingi benteng vulkanik megah Pegunungan Ijen dan Gunung Raung (3.332 mdpl), 
+                  yang secara administratif membatasi Banyuwangi dengan Kabupaten Bondowoso dan Kabupaten Jember.
+                </p>
+              </div>
+
+              <!-- Utara -->
+              <div class="boundary-item">
+                <span class="boundary-dir">⬆️ Sebelah Utara</span>
+                <div class="boundary-name">Kabupaten Situbondo</div>
+                <p class="boundary-desc">
+                  Berbatasan darat langsung dengan Kabupaten Situbondo di area savana Bajulmati dan gerbang 
+                  menuju Taman Nasional Baluran (Africa van Java) serta jalur utama pantai utara (Pantura Jawa).
+                </p>
+              </div>
+            </div>
+
+            <!-- Panel Statistik Geografis -->
+            <div class="boundary-card">
+              <h3 class="boundary-card-title">
+                <span>📊</span>
+                <span>Fakta Geografis Resmi</span>
+              </h3>
+              <ul class="geo-stats-list">
+                <li>
+                  <span>Luas Wilayah</span>
+                  <span>5.782,50 km²</span>
+                </li>
+                <li>
+                  <span>Status Wilayah</span>
+                  <span>Kab. Terluas di Jawa</span>
+                </li>
+                <li>
+                  <span>Panjang Garis Pantai</span>
+                  <span>± 175,8 km</span>
+                </li>
+                <li>
+                  <span>Jumlah Kecamatan</span>
+                  <span>25 Kecamatan</span>
+                </li>
+                <li>
+                  <span>Desa / Kelurahan</span>
+                  <span>189 Desa / 28 Kel.</span>
+                </li>
+                <li>
+                  <span>Puncak Tertinggi</span>
+                  <span>Gn. Raung (3.332 mdpl)</span>
+                </li>
+                <li>
+                  <span>Letak Astronomis</span>
+                  <span>7°43′–8°46′ LS • 113°53′–114°38′ BT</span>
+                </li>
+              </ul>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         BANNER INFORMASI KONEKTIVITAS: PINTU GERBANG JAWA - BALI
+         ========================================================================= -->
+    <section class="section alt-bg">
+      <div class="container">
+        <div style="background: var(--color-bg-card); border: 1px solid var(--border-gold-subtle); border-radius: var(--radius-lg); padding: 36px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center;">
+          <div>
+            <div class="cultural-badge gold">Konektivitas Strategis</div>
+            <h3 style="font-size: 1.6rem; color: var(--color-gold-pale); margin: 8px 0 12px;">Gerbang Maritim &amp; Udara Timur Nusantara</h3>
+            <p style="color: var(--color-text-secondary); line-height: 1.7; font-size: 0.95rem; margin-bottom: 14px;">
+              Posisi Banyuwangi menjadikannya simpul transportasi terpenting di Jawa Timur. 
+              Selain Pelabuhan Ketapang yang beroperasi 24 jam melayani penyeberangan ke Bali, Banyuwangi memiliki 
+              <strong>Bandar Udara Internasional Banyuwangi (BWX)</strong> yang dirancang dengan arsitektur hijau tahan gempa berkonsep <em>Green Airport</em> pertama di Indonesia dan meraih penghargaan bergengsi arsitektur internasional Aga Khan Award.
+            </p>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <a href="https://maps.google.com/?q=Bandar+Udara+Internasional+Banyuwangi" target="_blank" rel="noopener noreferrer" class="cultural-badge cultural-badge-link" title="Buka Bandara Hijau Blimbingsari di Google Maps">✈️ Bandara Hijau Blimbingsari ↗</a>
+              <a href="https://maps.google.com/?q=Pelabuhan+Ketapang+Banyuwangi" target="_blank" rel="noopener noreferrer" class="cultural-badge cultural-badge-link" title="Buka Pelabuhan Ketapang di Google Maps">🚢 Pelabuhan Ketapang ↗</a>
+              <a href="https://maps.google.com/?q=Stasiun+Banyuwangi+Kota" target="_blank" rel="noopener noreferrer" class="cultural-badge cultural-badge-link" title="Buka Stasiun Banyuwangi Kota di Google Maps">🚆 Stasiun Banyuwangi Kota ↗</a>
+              <a href="https://maps.google.com/?q=Stasiun+Ketapang+Banyuwangi" target="_blank" rel="noopener noreferrer" class="cultural-badge cultural-badge-link" title="Buka Stasiun Ketapang di Google Maps">🚆 Stasiun Ketapang ↗</a>
+            </div>
+          </div>
+
+          <div style="background: rgba(11, 15, 25, 0.7); border: 1px solid var(--border-glass); border-radius: var(--radius-md); padding: 24px; text-align: center;">
+            <div style="font-size: 2.8rem; margin-bottom: 8px;">🌅</div>
+            <h4 style="color: var(--color-gold-light); font-size: 1.15rem; margin-bottom: 6px;">"The Sunrise of Java"</h4>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.6;">
+              Karena berada di titik paling timur Pulau Jawa, Banyuwangi adalah tempat pertama di Pulau Jawa yang disapa oleh hangatnya fajar sinar matahari pagi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <img src="images/emblem-banyuwangi.svg" alt="Emblem Banyuwangi" class="brand-emblem">
+            <div class="brand-text">
+              <span class="brand-title">BANYUWANGI</span>
+              <span class="brand-subtitle">Bumi Blambangan</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Peta digital interaktif dan ringkasan data geografis resmi Kabupaten Banyuwangi, The Sunrise of Java.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigasi Halaman</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda Utama</a></li>
+            <li><a href="sejarah.html">Alur Sejarah Blambangan</a></li>
+            <li><a href="tradisi.html">Tradisi Suku Osing</a></li>
+            <li><a href="spot-jempolan.html">Spot Wisata Jempolan</a></li>
+            <li><a href="peta.html">Peta &amp; Batas Wilayah</a></li>
+            <li><a href="profil.html">Profil Pembuat</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Batas Wilayah</h4>
+          <ul class="footer-links">
+            <li><a href="#">Timur: Selat Bali (Jalur ke Bali)</a></li>
+            <li><a href="#">Selatan: Samudra Hindia (Alas Purwo)</a></li>
+            <li><a href="#">Barat: Gn. Raung (Bondowoso/Jember)</a></li>
+            <li><a href="#">Utara: Kab. Situbondo (Pantura)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Informasi Praktikum</h4>
+          <div class="footer-academic-badge">
+            <strong>Tugas Praktikum Pemrograman Web 1</strong>
+            <p>Pengembang: Yandika Syalom</p>
+            <p style="margin-top: 4px; font-size: 0.78rem; color: #fca5a5;">Afiliasi: Radar Banyuwangi</p>
+            <p style="margin-top: 6px; font-size: 0.78rem; color: var(--color-text-muted);">
+              Sematan iframe Google Maps responsif dan integrasi filter titik lokasi menggunakan JavaScript murni.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>
+        &copy; 2026 <strong>Yandika Syalom, Radar Banyuwangi</strong>. Tata Ruang &amp; Geografi Wilayah.
+      </div>
+      <div>
+        BGM: <em>"Umbul-Umbul Blambangan"</em> (Cipt. Andang C.Y.)
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Interaktivitas Utama -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+

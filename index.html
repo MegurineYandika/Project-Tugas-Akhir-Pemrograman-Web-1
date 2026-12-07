@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mengenal Lebih Dekat Banyuwangi - The Sunrise of Java, Bumi Blambangan. Portal informasi sejarah, tradisi kebudayaan Osing, destinasi wisata unggulan, dan peta interaktif.">
+  <title>Banyuwangi: The Sunrise of Java | Beranda Bumi Blambangan</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/emblem-banyuwangi.svg">
+</head>
+<body>
+
+  <!-- =========================================================================
+       OVERLAY SAMBUTAN & AUTOPLAY CONSENT (SOLUSI KEBIJAKAN BROWSER)
+       ========================================================================= -->
+  <div class="welcome-modal-overlay" id="welcomeOverlay">
+    <div class="welcome-modal-card">
+      <img src="images/emblem-banyuwangi.svg" alt="Emblem Banyuwangi" class="welcome-modal-emblem">
+      <h2 class="welcome-greeting">Sugeng Rawuh ring Banyuwangi</h2>
+      <p class="welcome-subtitle">Bumi Blambangan • The Sunrise of Java</p>
+      <p class="welcome-body-text">
+        Selamat datang di portal eksplorasi kebudayaan, sejarah megah, dan keajaiban alam Kabupaten Banyuwangi. 
+        Nikmati pengalaman penjelajahan interaktif dengan iringan lagu daerah resmi <strong>"Umbul-Umbul Blambangan"</strong>.
+      </p>
+      <div class="welcome-btn-group">
+        <button class="btn btn-primary" id="btnWelcomeMusic">
+          <span>🎵 Jelajahi dengan Musik Daerah</span>
+        </button>
+        <button class="btn btn-outline" id="btnWelcomeMute">
+          <span>🔇 Jelajahi Tanpa Suara</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       NAVBAR (STICKY & BLUR EFFECT)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Banyuwangi">
+        <img src="images/emblem-banyuwangi.svg" alt="Logo Blambangan" class="brand-emblem">
+        <div class="brand-text">
+          <span class="brand-title">BANYUWANGI</span>
+          <span class="brand-subtitle">The Sunrise of Java</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Utama -->
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Beranda</a></li>
+          <li><a href="sejarah.html" class="nav-link">Sejarah</a></li>
+          <li><a href="tradisi.html" class="nav-link">Tradisi & Budaya</a></li>
+          <li><a href="spot-jempolan.html" class="nav-link">Spot Unggulan</a></li>
+          <li><a href="peta.html" class="nav-link">Peta Wilayah</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Pembuat</a></li>
+        </ul>
+      </nav>
+
+      <!-- Aksi Navigasi (Audio Status & Mobile Toggle) -->
+      <div class="nav-actions">
+        <button class="btn-nav-audio" id="navAudioBtn" title="Kendali Musik Latar">
+          <span class="nav-audio-icon">🔈</span>
+          <span class="nav-audio-text">Putar BGM</span>
+        </button>
+        <button class="nav-toggle-btn" id="navToggleBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       HERO SECTION
+       ========================================================================= -->
+  <main>
+    <section class="hero-section">
+      <div class="hero-bg-overlay"></div>
+      <img src="images/gajah-oling.svg" alt="Ornamen Batik Gajah Oling" class="hero-watermark">
+
+      <div class="container hero-content">
+        <div class="cultural-badge gold">
+          <span>☀️</span>
+          <span>Tamansari Nusantara di Ujung Timur Jawa</span>
+        </div>
+
+        <h1 class="hero-tagline">
+          Banyuwangi: <br>
+          <span class="text-gold-gradient">The Sunrise of Java</span> &amp; <br>
+          <span class="text-red-gradient">Bumi Blambangan</span>
+        </h1>
+
+        <p class="hero-desc">
+          Menyimpan warisan agung Kerajaan Blambangan yang heroik, keluhuran tradisi masyarakat suku Osing, 
+          hingga pesona magis Kawah Ijen dengan Blue Fire dunia. Selamat menyelami keindahan kabupaten terluas di Pulau Jawa.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="spot-jempolan.html" class="btn btn-primary">
+            <span>Jelajahi Spot Unggulan</span>
+            <span>➔</span>
+          </a>
+          <a href="sejarah.html" class="btn btn-secondary">
+            <span>Kisah Sejarah Blambangan</span>
+          </a>
+          <a href="peta.html" class="btn btn-outline">
+            <span>🗺️ Lihat Peta Wilayah</span>
+          </a>
+        </div>
+
+        <!-- Quick Stats Bar -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">5.782 km²</span>
+            <span class="stat-label">Kabupaten Terluas di Jawa</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">18 Des 1771</span>
+            <span class="stat-label">Hari Jadi (Puputan Bayu)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">77+</span>
+            <span class="stat-label">Festival Budaya Tahunan</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">UNESCO</span>
+            <span class="stat-label">Global Geopark Ijen</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         NAVIGASI CEPAT: EMPAT PILAR PESONA BANYUWANGI
+         ========================================================================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge">Eksplorasi Utama</div>
+          <h2 class="section-title">Empat Pilar Pesona <span class="text-gold-gradient">Bumi Blambangan</span></h2>
+          <p class="section-desc">
+            Temukan kekayaan sejarah, ragam ritual magis suku Osing, pesona alam bertaraf internasional, serta batas geografis strategis Banyuwangi.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/emblem-banyuwangi.svg" alt="Ornamen" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1: Sejarah -->
+          <article class="feature-card">
+            <div class="card-icon-box">🏛️</div>
+            <h3 class="card-title">Jejak Sejarah Megah</h3>
+            <p class="card-desc">
+              Dari cikal bakal Kerajaan Blambangan yang pantang menyerah, ketokohan Prabu Tawangalun, hingga heroisme Perang Puputan Bayu 1771 melawan VOC.
+              Menilik dari Sejarahwan Blambangan, Hal tersebut masih dapat diperdebatkan
+              -Antoyo (2011, Radar Banyuwangi)
+            </p>
+            <a href="sejarah.html" class="card-footer-link">
+              <span>Buka Timeline Sejarah</span>
+              <span>➔</span>
+            </a>
+          </article>
+
+          <!-- Card 2: Tradisi Osing -->
+          <article class="feature-card">
+            <div class="card-icon-box">🎭</div>
+            <h3 class="card-title">Tradisi Sakral Osing</h3>
+            <p class="card-desc">
+              Keanggunan Tari Gandrung, ritual trance Seblang Olehsari, Barong Ider Bumi Kemiren, hingga aksi mistis Kebo-keboan Alasmalang yang sarat makna.
+            </p>
+            <a href="tradisi.html" class="card-footer-link">
+              <span>Jelajahi Tradisi Budaya</span>
+              <span>➔</span>
+            </a>
+          </article>
+
+          <!-- Card 3: Destinasi Wisata -->
+          <article class="feature-card">
+            <div class="card-icon-box">🌋</div>
+            <h3 class="card-title">Spot Jempolan Dunia</h3>
+            <p class="card-desc">
+              Fenomena langka Blue Fire Kawah Ijen, ombak legendaris G-Land di Alas Purwo, magisnya De Djawatan, hingga keindahan bahari Bangsring Underwater.
+            </p>
+            <a href="spot-jempolan.html" class="card-footer-link">
+              <span>Katalog Wisata & Peta</span>
+              <span>➔</span>
+            </a>
+          </article>
+
+          <!-- Card 4: Peta & Geografis -->
+          <article class="feature-card">
+            <div class="card-icon-box">🗺️</div>
+            <h3 class="card-title">Peta & Batas Wilayah</h3>
+            <p class="card-desc">
+              Peta interaktif terpadu Kabupaten Banyuwangi. Pelajari batas wilayah Selat Bali di timur, Samudra Hindia di selatan, dan deretan pegunungan vulkanik.
+            </p>
+            <a href="peta.html" class="card-footer-link">
+              <span>Buka Peta Interaktif</span>
+              <span>➔</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CULTURAL SHOWCASE: FILOSOFI GAJAH OLING & GANDRUNG
+         ========================================================================= -->
+    <section class="section alt-bg">
+      <div class="container">
+        <div class="culture-callout">
+          <img src="images/gajah-oling.svg" alt="Ornamen Latar Belakang Gajah Oling" class="culture-callout-watermark">
+          
+          <div class="callout-visual">
+            <div class="callout-image-wrap">
+              <img src="images/gajah-oling.svg" alt="Motif Batik Gajah Oling">
+            </div>
+          </div>
+
+          <div class="callout-content">
+            <div class="cultural-badge gold">Filosofi Luhur Luhur Osing</div>
+            <h3 class="callout-title">Batik Gajah Oling: <span class="text-gold-gradient">Eling marang Gusti</span></h3>
+            <blockquote class="callout-quote">
+              "Gajah nglambangaken samukawis kang ageng, dene Oling tegese Eling. Tegese, sedaya titah kedah tansah eling dhumateng Gusti Kang Maha Luhur."
+            </blockquote>
+            <p class="callout-desc" style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              Batik Gajah Oling merupakan motif tertua dan paling sakral di Banyuwangi. Bentuk lengkungan belalai gajah 
+              yang menyerupai tanda tanya dengan hiasan manggar kelapa menyimbolkan keteguhan iman, kebesaran jiwa, 
+              serta pengingat spiritual bagi masyarakat Blambangan agar senantiasa mengingat Tuhan Yang Maha Esa di setiap hembusan nafas.
+            </p>
+            <div class="callout-meta">
+              Identitas Khas • Motif Warisan Budaya Takbenda Indonesia
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         BANNER MUSIK DAERAH: UMBUL-UMBUL BLAMBANGAN
+         ========================================================================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge">Lagu Kebangsaan Daerah</div>
+          <h2 class="section-title">Lagu Daerah: <span class="text-red-gradient">Umbul-Umbul Blambangan</span></h2>
+          <p class="section-desc">
+            Diciptakan oleh maestro seni Andang C.Y., lagu ini merupakan mars kebanggaan rakyat Banyuwangi 
+            yang membangkitkan rasa cinta tanah air dan mengenang kejayaan Bumi Blambangan.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/emblem-banyuwangi.svg" alt="Ornamen" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <div style="max-width: 820px; margin: 0 auto; background: var(--color-bg-card); border: 1px solid var(--border-gold-subtle); border-radius: var(--radius-md); padding: 32px; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 20px;">
+            <div>
+              <h4 style="font-size: 1.25rem; color: var(--color-gold-pale); margin-bottom: 4px;">Lirik Pembuka yang Menggetarkan</h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-muted);">Laras Slendro Banyuwangi • Ciptaan: Andang C.Y.</p>
+            </div>
+            <button class="btn btn-primary" onclick="document.getElementById('audioFabBtn').click()">
+              <span>🎵 Buka Kontrol Audio</span>
+            </button>
+          </div>
+
+          <div style="background: rgba(11, 15, 25, 0.7); border-left: 3px solid var(--color-red-primary); padding: 20px; border-radius: var(--radius-sm); font-style: italic; line-height: 1.8; color: var(--color-text-secondary);">
+            "Belambangan, Belambangan...<br>
+            Umbul-umbul Belambangan eman<br>
+            He umbul-umbul he Belambangan...<br>
+            Belambangan, Belambangan<br>
+            Tanah Jawa pucuk wetan"<br>
+            
+
+          </div>
+          
+          <div style="margin-top: 18px; font-size: 0.85rem; color: var(--color-text-muted); display: flex; align-items: center; gap: 10px;">
+            <span>ℹ️</span>
+            <span>Anda dapat mengontrol volume, menjeda, atau mendengarkan instrumen melalui tombol audio mengambang di pojok kanan bawah layar.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         VIDEO DOKUMENTER PESONA BANYUWANGI (YOUTUBE IFRAME)
+         ========================================================================= -->
+    <section class="section alt-bg" id="video-banyuwangi">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge">Galeri Audio Visual</div>
+          <h2 class="section-title">Pesona <span class="text-gold-gradient">Bumi Blambangan</span></h2>
+          <p class="section-desc">
+            Saksikan keindahan alam, kekayaan tradisi, dan pesona budaya Banyuwangi melalui tayangan video pilihan berikut.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/emblem-banyuwangi.svg" alt="Ornamen" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <div class="video-showcase-card">
+          <div class="video-embed-frame">
+            <iframe
+              width="640"
+              height="480"
+              src="https://www.youtube.com/embed/HHH0_BrI6qI?rel=0"
+              title="Video Pesona Banyuwangi"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <div class="video-showcase-footer">
+          <span>🎬 Tips: Anda dapat menjeda BGM melalui tombol audio mengambang agar suara video terdengar lebih jelas.</span>
+          <a href="https://www.youtube.com/watch?v=HHH0_BrI6qI" target="_blank" rel="noopener noreferrer" style="color: var(--color-gold-light); font-weight: 600;">
+            Tonton di YouTube ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         PETA WEBSITE (SITEMAP POHON NAVIGASI PORTAL)
+         ========================================================================= -->
+    <section class="section" id="peta-website">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge gold">Direktori Portal</div>
+          <h2 class="section-title">Peta <span class="text-red-gradient">Website</span></h2>
+          <p class="section-desc">
+            Pohon navigasi interaktif seluruh halaman dan bagian utama Portal Eksplorasi Banyuwangi untuk memudahkan penjelajahan konten.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/emblem-banyuwangi.svg" alt="Ornamen" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <div class="sitemap-tree">
+          <!-- Root Node Portal -->
+          <div class="sitemap-root-wrap">
+            <a href="index.html" class="sitemap-root-hub">
+              <img src="images/emblem-banyuwangi.svg" alt="Emblem Banyuwangi">
+              <div>
+                <div class="sitemap-root-title">PORTAL BUMI BLAMBANGAN</div>
+                <div class="sitemap-root-sub">Pusat Eksplorasi • 6 Halaman Utama</div>
+              </div>
+            </a>
+            <div class="sitemap-trunk-line"></div>
+          </div>
+          <div class="sitemap-branch-rail"></div>
+
+          <div class="sitemap-grid">
+            <!-- 01. Beranda -->
+            <article class="sitemap-card">
+              <div class="sitemap-card-header">
+                <div class="sitemap-card-icon">🏠</div>
+                <div class="sitemap-card-title-wrap">
+                  <h3 class="sitemap-card-title">Beranda Utama</h3>
+                  <span class="sitemap-card-path">index.html</span>
+                </div>
+                <span class="sitemap-num">01</span>
+              </div>
+              <ul class="sitemap-list">
+                <li><a href="index.html"><span>Hero &amp; Sambutan Banyuwangi</span><span>➔</span></a></li>
+                <li><a href="index.html#video-banyuwangi"><span>Video Pesona Banyuwangi</span><span>➔</span></a></li>
+                <li><a href="index.html#peta-website"><span>Peta Website Portal</span><span>➔</span></a></li>
+              </ul>
+            </article>
+
+            <!-- 02. Sejarah -->
+            <article class="sitemap-card">
+              <div class="sitemap-card-header">
+                <div class="sitemap-card-icon">📜</div>
+                <div class="sitemap-card-title-wrap">
+                  <h3 class="sitemap-card-title">Alur Sejarah</h3>
+                  <span class="sitemap-card-path">sejarah.html</span>
+                </div>
+                <span class="sitemap-num">02</span>
+              </div>
+              <ul class="sitemap-list">
+                <li><a href="sejarah.html"><span>Timeline Kerajaan Blambangan</span><span>➔</span></a></li>
+                <li><a href="sejarah.html"><span>Perang Puputan Bayu (1771)</span><span>➔</span></a></li>
+                <li><a href="sejarah.html"><span>Transformasi Banyuwangi Modern</span><span>➔</span></a></li>
+              </ul>
+            </article>
+
+            <!-- 03. Tradisi -->
+            <article class="sitemap-card">
+              <div class="sitemap-card-header">
+                <div class="sitemap-card-icon">💃</div>
+                <div class="sitemap-card-title-wrap">
+                  <h3 class="sitemap-card-title">Tradisi &amp; Budaya</h3>
+                  <span class="sitemap-card-path">tradisi.html</span>
+                </div>
+                <span class="sitemap-num">03</span>
+              </div>
+              <ul class="sitemap-list">
+                <li><a href="tradisi.html"><span>Katalog Budaya Suku Osing</span><span>➔</span></a></li>
+                <li><a href="tradisi.html"><span>Tari Gandrung, Seblang &amp; Barong</span><span>➔</span></a></li>
+                <li><a href="tradisi.html"><span>Kebo-Keboan &amp; Tumpeng Sewu</span><span>➔</span></a></li>
+              </ul>
+            </article>
+
+            <!-- 04. Spot Jempolan -->
+            <article class="sitemap-card">
+              <div class="sitemap-card-header">
+                <div class="sitemap-card-icon">🌋</div>
+                <div class="sitemap-card-title-wrap">
+                  <h3 class="sitemap-card-title">Spot Jempolan</h3>
+                  <span class="sitemap-card-path">spot-jempolan.html</span>
+                </div>
+                <span class="sitemap-num">04</span>
+              </div>
+              <ul class="sitemap-list">
+                <li><a href="spot-jempolan.html#ijen"><span>Kawah Ijen (Blue Fire)</span><span>➔</span></a></li>
+                <li><a href="spot-jempolan.html#alaspurwo"><span>TN Alas Purwo / G-Land</span><span>➔</span></a></li>
+                <li><a href="spot-jempolan.html#pulaumerah"><span>Pantai Pulau Merah</span><span>➔</span></a></li>
+                <li><a href="spot-jempolan.html#djawatan"><span>De Djawatan Benculuk</span><span>➔</span></a></li>
+                <li><a href="spot-jempolan.html#bangsring"><span>Bangsring Underwater</span><span>➔</span></a></li>
+              </ul>
+            </article>
+
+            <!-- 05. Peta & Wilayah -->
+            <article class="sitemap-card">
+              <div class="sitemap-card-header">
+                <div class="sitemap-card-icon">🗺️</div>
+                <div class="sitemap-card-title-wrap">
+                  <h3 class="sitemap-card-title">Peta &amp; Geografi</h3>
+                  <span class="sitemap-card-path">peta.html</span>
+                </div>
+                <span class="sitemap-num">05</span>
+              </div>
+              <ul class="sitemap-list">
+                <li><a href="peta.html"><span>Peta Interaktif Google Maps</span><span>➔</span></a></li>
+                <li><a href="peta.html"><span>Batas Wilayah &amp; Fakta Geografis</span><span>➔</span></a></li>
+                <li><a href="peta.html"><span>Akses Bandara, Pelabuhan &amp; Stasiun</span><span>➔</span></a></li>
+              </ul>
+            </article>
+
+            <!-- 06. Profil Pembuat -->
+            <article class="sitemap-card">
+              <div class="sitemap-card-header">
+                <div class="sitemap-card-icon">👤</div>
+                <div class="sitemap-card-title-wrap">
+                  <h3 class="sitemap-card-title">Profil Pembuat</h3>
+                  <span class="sitemap-card-path">profil.html</span>
+                </div>
+                <span class="sitemap-num">06</span>
+              </div>
+              <ul class="sitemap-list">
+                <li><a href="profil.html"><span>Biodata Yandika Syalom</span><span>➔</span></a></li>
+                <li><a href="profil.html"><span>Riwayat Pendidikan</span><span>➔</span></a></li>
+                <li><a href="profil.html"><span>Kolaborasi Radar Banyuwangi</span><span>➔</span></a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SPOTLIGHT PROFIL PEMBUAT & RADAR BANYUWANGI
+         ========================================================================= -->
+    <section class="section alt-bg">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 36px;">
+          <div class="cultural-badge gold">Kreator &amp; Pengembang Web</div>
+          <h2 class="section-title">Profil <span class="text-gold-gradient">Pembuat Proyek</span></h2>
+          <p class="section-desc">
+            Inisiatif digital edukasi kebudayaan oleh putra daerah Banyuwangi yang berkolaborasi dengan <strong>Radar Banyuwangi</strong>.
+          </p>
+        </div>
+
+        <div class="profile-hero-card" style="margin-bottom: 0;">
+          <div class="profile-avatar-wrap">
+            <img src="images/avatar-yandika.svg" alt="Avatar Yandika Syalom">
+          </div>
+          <div class="profile-hero-info">
+            <div class="cultural-badge" style="margin-bottom: 8px;">Mahasiswa Praktikum Pemrograman Web 1</div>
+            <h3 class="profile-name">Yandika Syalom</h3>
+            <p class="profile-tagline">
+              Penganjuran, Banyuwangi (29 Januari 2007) • Alumnus SMAN 1 GIRI Taruna Bangsa
+            </p>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+              <span class="radar-badge">
+                <span>📰</span>
+                <span>Radar Banyuwangi</span>
+              </span>
+              <a href="profil.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.86rem;">
+                <span>👤 Lihat Profil Lengkap &amp; Pendidikan</span>
+                <span>➔</span>
+              </a>
+              <a href="mailto:dandi2881game@gmail.com" class="btn btn-outline" style="padding: 8px 18px; font-size: 0.86rem;">
+                <span>✉️ dandi2881game@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER (LENGKAP DENGAN INFORMASI TUGAS AKHIR PEMROGRAMAN WEB 1)
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <!-- Kolom Brand -->
+        <div>
+          <a href="index.html" class="brand-logo">
+            <img src="images/emblem-banyuwangi.svg" alt="Emblem Banyuwangi" class="brand-emblem">
+            <div class="brand-text">
+              <span class="brand-title">BANYUWANGI</span>
+              <span class="brand-subtitle">Bumi Blambangan</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Portal eksplorasi kebudayaan, sejarah kejayaan Blambangan, ragam tradisi masyarakat suku Osing, 
+            serta keindahan bentang alam eksotis di ujung timur Pulau Jawa.
+          </p>
+        </div>
+
+        <!-- Kolom Navigasi Cepat -->
+        <div>
+          <h4 class="footer-col-title">Navigasi Halaman</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda Utama</a></li>
+            <li><a href="sejarah.html">Alur Sejarah Blambangan</a></li>
+            <li><a href="tradisi.html">Tradisi Suku Osing</a></li>
+            <li><a href="spot-jempolan.html">Spot Wisata Jempolan</a></li>
+            <li><a href="peta.html">Peta &amp; Batas Wilayah</a></li>
+            <li><a href="profil.html">Profil Pembuat</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Destinasi Populer -->
+        <div>
+          <h4 class="footer-col-title">Spot Favorit</h4>
+          <ul class="footer-links">
+            <li><a href="spot-jempolan.html#ijen">Kawah Ijen (Blue Fire)</a></li>
+            <li><a href="spot-jempolan.html#alaspurwo">Taman Nasional Alas Purwo</a></li>
+            <li><a href="spot-jempolan.html#pulaumerah">Pantai Pulau Merah</a></li>
+            <li><a href="spot-jempolan.html#djawatan">De Djawatan Benculuk</a></li>
+            <li><a href="spot-jempolan.html#bangsring">Bangsring Underwater</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom Akademik & Informasi Tugas -->
+        <div>
+          <h4 class="footer-col-title">Informasi Praktikum</h4>
+          <div class="footer-academic-badge">
+            <strong>Tugas Praktikum Pemrograman Web 1</strong>
+            <p>Pengembang: Yandika Syalom</p>
+            <p style="margin-top: 4px; font-size: 0.78rem; color: #fca5a5;">Afiliasi: Radar Banyuwangi</p>
+            <p style="margin-top: 6px; font-size: 0.78rem; color: var(--color-text-muted);">
+              Teknologi: HTML5 Semantic, CSS3 Modular (Grid/Flexbox/:root), JavaScript Pure (ES6+), Dual-Engine Audio Player (Umbul-Umbul Blambangan).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Baris Hak Cipta & Info (Yandika Syalom, Radar Banyuwangi) -->
+    <div class="container footer-bottom">
+      <div>
+        &copy; 2026 <strong>Yandika Syalom, Radar Banyuwangi</strong>. Dibuat dengan bangga untuk pelestarian warisan budaya Nusantara.
+      </div>
+      <div>
+        BGM: <em>"Umbul-Umbul Blambangan"</em> (Cipt. Andang C.Y.)
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Interaktivitas Utama -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+

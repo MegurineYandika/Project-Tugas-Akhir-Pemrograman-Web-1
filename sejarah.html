@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alur Sejarah Kabupaten Banyuwangi: Dari Kejayaan Kerajaan Blambangan, Ketokohan Minak Jinggo dan Prabu Tawangalun, Perang Puputan Bayu 1771, Legenda Sri Tanjung, hingga Banyuwangi Modern.">
+  <title>Jejak Sejarah Blambangan & Banyuwangi | The Sunrise of Java</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/emblem-banyuwangi.svg">
+</head>
+<body>
+
+  <!-- =========================================================================
+       NAVBAR (STICKY & BLUR EFFECT)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Banyuwangi">
+        <img src="images/emblem-banyuwangi.svg" alt="Logo Blambangan" class="brand-emblem">
+        <div class="brand-text">
+          <span class="brand-title">BANYUWANGI</span>
+          <span class="brand-subtitle">The Sunrise of Java</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Utama -->
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="sejarah.html" class="nav-link active">Sejarah</a></li>
+          <li><a href="tradisi.html" class="nav-link">Tradisi & Budaya</a></li>
+          <li><a href="spot-jempolan.html" class="nav-link">Spot Unggulan</a></li>
+          <li><a href="peta.html" class="nav-link">Peta Wilayah</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Pembuat</a></li>
+        </ul>
+      </nav>
+
+      <!-- Aksi Navigasi (Audio Status & Mobile Toggle) -->
+      <div class="nav-actions">
+        <button class="btn-nav-audio" id="navAudioBtn" title="Kendali Musik Latar">
+          <span class="nav-audio-icon">🔈</span>
+          <span class="nav-audio-text">Putar BGM</span>
+        </button>
+        <button class="nav-toggle-btn" id="navToggleBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       PAGE HEADER SECTION
+       ========================================================================= -->
+  <main>
+    <section class="section" style="padding-top: 60px; padding-bottom: 20px;">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge gold">Kronik Perjalanan Abadi</div>
+          <h1 class="section-title">Alur Sejarah <span class="text-gold-gradient">Bumi Blambangan</span></h1>
+          <p class="section-desc">
+            Menelusuri tapak ketangguhan kerajaan Hindu terakhir di tanah Jawa, heroisme para ksatria menentang hegemoni penjajahan, 
+            hingga transformasi spektakuler menjadi kabupaten percontohan berdaya saing global.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/gajah-oling.svg" alt="Ornamen Batik Gajah Oling" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <!-- Kutipan Heroik Blambangan -->
+        <div style="max-width: 860px; margin: 0 auto 50px; background: rgba(185, 28, 28, 0.15); border: 1px solid var(--border-red-subtle); border-radius: var(--radius-md); padding: 24px 30px; text-align: center;">
+          <blockquote style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--color-gold-pale); font-style: italic; margin-bottom: 8px;">
+            "Belanda mungkin berhasil menguasai tanahnya, namun tidak pernah sanggup menaklukkan jiwa merdeka ksatria Blambangan."
+          </blockquote>
+          <p style="font-size: 0.82rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.08em;">
+            Catatan Perjuangan Rakyat Ujung Timur Jawa
+          </p>
+        </div>
+
+        <!-- =====================================================================
+             VERTICAL TIMELINE INTERAKTIF
+             ===================================================================== -->
+        <div class="timeline-container">
+          
+          <!-- TIMELINE ITEM 1: KERAJAAN BLAMBANGAN -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <article class="timeline-card">
+              <div class="timeline-media">
+                <img src="images/sejarah-blambangan.svg" alt="Ilustrasi Panji Kerajaan Blambangan" loading="lazy">
+              </div>
+              <span class="timeline-year">Abad ke-13 - 14 M</span>
+              <h3 class="timeline-title">Fajar Kerajaan Blambangan</h3>
+              <p class="timeline-body">
+                Blambangan didirikan sebagai kelanjutan dari imperium Singhasari dan Majapahit. 
+                Memiliki posisi sangat strategis di semenanjung timur Jawa, Blambangan berkembang menjadi 
+                pusat maritim dan benteng kebudayaan Hindu yang mandiri serta makmur.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Majapahit</span>
+                <span class="timeline-tag">Hindu-Jawa</span>
+                <span class="timeline-tag">Pelabuhan Kuno</span>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.8rem;"
+                  data-modal-target="modal"
+                  data-modal-category="Era Kerajaan Kuno"
+                  data-modal-title="Fajar & Cikal Bakal Kerajaan Blambangan"
+                  data-modal-content="<p>Kerajaan Blambangan merupakan kerajaan Hindu terakhir di Pulau Jawa yang mampu bertahan hingga abad ke-18. Berakar dari trah penguasa Singhasari dan Majapahit, wilayah Blambangan mencakup daerah Banyuwangi, Jember, Bondowoso, hingga Lumajang.</p><p>Blambangan memiliki kekuatan armada laut yang disegani karena menguasai Selat Bali dan jalur pelayaran menuju Kepulauan Maluku. Masyarakatnya menjunjung tinggi kearifan agraris dan spiritualitas leluhur yang kelak melahirkan entitas budaya khas suku Osing (Wong Osing).</p>">
+                  📖 Baca Kisah Lengkap
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- TIMELINE ITEM 2: MINAK JINGGO & BABAD JAWA -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <article class="timeline-card">
+              <span class="timeline-year">Abad ke-15 M</span>
+              <h3 class="timeline-title">Kisah Minak Jinggo &amp; Babad Damarwulan</h3>
+              <p class="timeline-body">
+                Sosok legendaris Minak Jinggo (Adipati Urubisma) tercatat dalam Babad Tanah Jawi sebagai 
+                pemimpin Blambangan yang berani menantang dominasi Majapahit. Bagi masyarakat lokal, Minak Jinggo 
+                dihormati sebagai simbol keberanian membela tanah tumpah darah.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Minak Jinggo</span>
+                <span class="timeline-tag">Ksatria Blambangan</span>
+                <span class="timeline-tag">Babad Jawa</span>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.8rem;"
+                  data-modal-target="modal"
+                  data-modal-category="Ketokohan Legendaris"
+                  data-modal-title="Minak Jinggo: Antara Mitos Mataram & Heroisme Blambangan"
+                  data-modal-content="<p>Dalam sastra babad keraton Jawa tengah (Damarwulan), Minak Jinggo sering digambarkan secara antagonis. Namun, dalam perspektif kacamata sejarah dan folklor rakyat Banyuwangi, Minak Jinggo (Bhre Wirabhumi) adalah seorang adipati berjiwa ksatria yang memperjuangkan kemandirian Blambangan dari dominasi kekuasaan luar.</p><p>Karakternya yang gagah perkasa, sakti mandraguna dengan senjata Gada Wesi Kuning, tetap menjadi ikon keberanian yang menginspirasi berbagai seni pertunjukan rakyat di Banyuwangi hingga hari ini.</p>">
+                  📖 Baca Kisah Lengkap
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- TIMELINE ITEM 3: PRABU TAWANGALUN & MACAN PUTIH -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <article class="timeline-card">
+              <span class="timeline-year">1655 - 1691 M</span>
+              <h3 class="timeline-title">Masa Keemasan Prabu Tawangalun</h3>
+              <p class="timeline-body">
+                Di bawah kepemimpinan Prabu Tawangalun yang bergelar Susuhunan Blambangan, ibu kota dipindahkan 
+                ke Macan Putih (Kabat). Kerajaan mengalami era kemakmuran ekonomi, stabilitas politik, 
+                dan kedamaian spiritual tertinggi yang diakui oleh kerajaan-kerajaan Bali dan Jawa.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Prabu Tawangalun</span>
+                <span class="timeline-tag">Ibu Kota Macan Putih</span>
+                <span class="timeline-tag">Zaman Kemakmuran</span>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.8rem;"
+                  data-modal-target="modal"
+                  data-modal-category="Kejayaan Blambangan"
+                  data-modal-title="Era Keemasan Kerajaan Macan Putih & Prabu Tawangalun"
+                  data-modal-content="<p>Prabu Tawangalun adalah raja terbesar Blambangan abad ke-17. Beliau dikenal bertapa di Hutan Sudimara sebelum mendirikan pusat pemerintahan di Macan Putih (sekarang masuk wilayah Kecamatan Kabat, Banyuwangi).</p><p>Pada masa ini, Blambangan memiliki benteng-benteng pertahanan kokoh, lumbung pangan melimpah, dan relasi diplomatik yang erat dengan Kerajaan Mengwi di Bali. Di bawah panji Prabu Tawangalun, rakyat Blambangan menikmati rasa aman dari rongrongan kekuatan ekspansionis Mataram maupun kompeni dagang Belanda (VOC).</p>">
+                  📖 Baca Kisah Lengkap
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- TIMELINE ITEM 4: PUPUTAN BAYU 18 DESEMBER 1771 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <article class="timeline-card" style="border-color: var(--color-red-bright); box-shadow: 0 0 25px rgba(185, 28, 28, 0.4);">
+              <div class="timeline-media" style="border-color: var(--color-red-bright);">
+                <img src="images/sejarah-puputanbayu.svg" alt="Monumen Perang Puputan Bayu Banyuwangi" loading="lazy">
+              </div>
+              <span class="timeline-year" style="background: var(--color-red-primary); color: #fff;">18 Desember 1771</span>
+              <div class="cultural-badge" style="margin-bottom: 8px;">Hari Jadi Banyuwangi (HARJABA)</div>
+              <h3 class="timeline-title" style="color: #fca5a5;">Perang Puputan Bayu: Puncak Heroisme Rakyat</h3>
+              <p class="timeline-body">
+                Pertempuran habis-habisan (puputan) rakyat Blambangan yang dipimpin Pangeran Jagapati 
+                melawan balatentara VOC Belanda di benteng Bayu (Songgon). Tanggal 18 Desember 1771 
+                diabadikan sebagai Hari Jadi Kabupaten Banyuwangi.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Pangeran Jagapati</span>
+                <span class="timeline-tag">Puputan Bayu</span>
+                <span class="timeline-tag">HARJABA 18 Des</span>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem;"
+                  data-modal-target="modal"
+                  data-modal-category="Pertempuran Penentu Kemerdekaan"
+                  data-modal-title="Perang Puputan Bayu (18 Desember 1771): Perang Paling Merugikan VOC di Jawa"
+                  data-modal-content="<p>Perang Puputan Bayu adalah perlawanan bersenjata paling berdarah dan paling mahal yang pernah dihadapi VOC Belanda di Pulau Jawa. Dipimpin oleh Pangeran Jagapati bersama para pejuang Blambangan seperti Jagalautan dan Sayu Wiwit, rakyat memusatkan benteng pertahanan di Rawa Bayu (Kecamatan Songgon saat ini).</p><p>Pada tanggal 18 Desember 1771, terjadi bentrokan dahsyat di mana ribuan pasukan kolonial dan tentara bayaran VOC berhasil dipukul mundur dan dibinasakan. Meski Pangeran Jagapati akhirnya gugur akibat luka panah beracun, heroisme 'Puputan' (bertarung hingga titik darah penghabisan demi kehormatan tanah air) menjadi tonggak kelahiran Kabupaten Banyuwangi yang diperingati setiap tahun sebagai HARJABA.</p>">
+                  🔥 Baca Kisah Heroik Puputan Bayu
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- TIMELINE ITEM 5: LEGENDA SRI TANJUNG & BANYU-WANGI -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <article class="timeline-card">
+              <span class="timeline-year">1774 M</span>
+              <h3 class="timeline-title">Penamaan Resmi Banyuwangi &amp; Legenda Sri Tanjung</h3>
+              <p class="timeline-body">
+                Pemerintah kolonial dan Bupati pertama Mas Tumenggung Wiraguno resmi menamai wilayah ini 
+                'Banyuwangi' (24 Oktober 1774). Nama ini berakar kuat pada legenda kesucian cinta 
+                Raden Sidopekso dan Sri Tanjung yang harum aromanya saat ditenggelamkan ke sungai.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Sri Tanjung</span>
+                <span class="timeline-tag">Raden Sidopekso</span>
+                <span class="timeline-tag">Air Harum Mewangi</span>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.8rem;"
+                  data-modal-target="modal"
+                  data-modal-category="Folklor & Asal Usul Nama"
+                  data-modal-title="Legenda Sri Tanjung dan Asal Mula Nama 'Banyuwangi'"
+                  data-modal-content="<p>Alkisah, Patih Sidopekso memiliki istri berparas jelita dan berbudi luhur bernama Sri Tanjung. Raja Sulahkromo terpesona dan berniat merebut Sri Tanjung dengan cara menugaskan Sidopekso menjalankan misi berbahaya ke tempat yang jauh.</p><p>Setelah Sidopekso kembali, sang raja memfitnah bahwa Sri Tanjung telah berkhianat. Termakan amarah cemburu, Sidopekso berniat membunuh istrinya di tepi sungai. Sebelum ditikam, Sri Tanjung bersumpah: jika ia bersalah, air sungai akan berbau anyir dan busuk; namun jika ia suci dan setia, air sungai akan berubah harum mewangi.</p><p>Seketika setelah tubuhnya masuk ke dalam air, sungai tersebut merebakkan keharuman yang luar biasa wangi ('Banyu Wangi'). Sidopekso menangis penuh penyesalan. Dari kisah kesucian inilah nama Banyuwangi diabadikan selamanya.</p>">
+                  📖 Baca Kisah Lengkap
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- TIMELINE ITEM 6: ERA MODERN -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <article class="timeline-card">
+              <span class="timeline-year">Abad ke-21 (Kini)</span>
+              <h3 class="timeline-title">Banyuwangi Modern: The Sunrise of Java</h3>
+              <p class="timeline-body">
+                Dari kota transit sepi di ujung timur Jawa, Banyuwangi bermetamorfosis menjadi ikon pariwisata 
+                berkelanjutan (eco-tourism), pusat festival budaya nasional (Banyuwangi Ethno Carnival & Gandrung Sewu), 
+                hingga penetapan Kawah Ijen sebagai UNESCO Global Geopark.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">UNESCO Geopark</span>
+                <span class="timeline-tag">Gandrung Sewu</span>
+                <span class="timeline-tag">Smart City</span>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.8rem;"
+                  data-modal-target="modal"
+                  data-modal-category="Era Kontemporer"
+                  data-modal-title="Transformasi Banyuwangi Modern Menuju Panggung Dunia"
+                  data-modal-content="<p>Dalam kurun dua dekade terakhir, Banyuwangi membalik stigma dari daerah terpencil menjadi salah satu kabupaten paling berprestasi di Indonesia. Berbasis pelestarian alam dan pemberdayaan masyarakat adat Osing, Banyuwangi meraih predikat UNWTO (Badan Pariwisata PBB) untuk Inovasi Kebijakan Publik Pariwisata.</p><p>Event akbar kolosal 'Gandrung Sewu' yang melibatkan ribuan penari di bibir Pantai Boom serta festival 'Banyuwangi Ethno Carnival' rutin menyedot perhatian wisatawan mancanegara. Kini, Banyuwangi bangga berdiri sebagai The Sunrise of Java.</p>">
+                  📖 Baca Kisah Lengkap
+                </button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CALL TO ACTION: BERALIH KE TRADISI & SPOT UNGGULAN
+         ========================================================================= -->
+    <section class="section alt-bg">
+      <div class="container" style="text-align: center; max-width: 760px;">
+        <h2 style="font-size: 2rem; margin-bottom: 16px; color: var(--color-gold-pale);">Lanjutkan Penjelajahan Budaya</h2>
+        <p style="color: var(--color-text-secondary); margin-bottom: 30px; font-size: 1.05rem;">
+          Sejarah panjang Blambangan mewariskan ritual dan kesenian sakral yang tetap hidup di tengah masyarakat suku Osing hingga hari ini.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <a href="tradisi.html" class="btn btn-primary">
+            <span>🎭 Lihat Tradisi & Budaya Osing</span>
+          </a>
+          <a href="spot-jempolan.html" class="btn btn-secondary">
+            <span>🌋 Kunjungi Spot Wisata Unggulan</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <img src="images/emblem-banyuwangi.svg" alt="Emblem Banyuwangi" class="brand-emblem">
+            <div class="brand-text">
+              <span class="brand-title">BANYUWANGI</span>
+              <span class="brand-subtitle">Bumi Blambangan</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Alur sejarah heroisme Bumi Blambangan: Menjaga marwah kedaulatan tanah leluhur di gerbang timur Nusantara.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigasi Halaman</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda Utama</a></li>
+            <li><a href="sejarah.html">Alur Sejarah Blambangan</a></li>
+            <li><a href="tradisi.html">Tradisi Suku Osing</a></li>
+            <li><a href="spot-jempolan.html">Spot Wisata Jempolan</a></li>
+            <li><a href="peta.html">Peta &amp; Batas Wilayah</a></li>
+            <li><a href="profil.html">Profil Pembuat</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Tokoh Penting</h4>
+          <ul class="footer-links">
+            <li><a href="#">Prabu Tawangalun (Macan Putih)</a></li>
+            <li><a href="#">Pangeran Jagapati (Puputan Bayu)</a></li>
+            <li><a href="#">Minak Jinggo (Adipati Blambangan)</a></li>
+            <li><a href="#">Sri Tanjung &amp; Sidopekso</a></li>
+            <li><a href="#">Mas Tumenggung Wiraguno</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Informasi Praktikum</h4>
+          <div class="footer-academic-badge">
+            <strong>Tugas Praktikum Pemrograman Web 1</strong>
+            <p>Pengembang: Yandika Syalom</p>
+            <p style="margin-top: 4px; font-size: 0.78rem; color: #fca5a5;">Afiliasi: Radar Banyuwangi</p>
+            <p style="margin-top: 6px; font-size: 0.78rem; color: var(--color-text-muted);">
+              Format Timeline CSS Flexbox/Grid responsif dengan modal interaktif JavaScript native.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>
+        &copy; 2026 <strong>Yandika Syalom, Radar Banyuwangi</strong>. Alur Sejarah Bumi Blambangan.
+      </div>
+      <div>
+        BGM: <em>"Umbul-Umbul Blambangan"</em> (Cipt. Andang C.Y.)
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Interaktivitas Utama -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+

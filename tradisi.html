@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eksplorasi Kebudayaan dan Tradisi Otentik Suku Osing Banyuwangi: Tari Gandrung, Ritual Trance Seblang Olehsari & Bakungan, Barong Ider Bumi Kemiren, Kebo-keboan Alasmalang, dan Tumpeng Sewu.">
+  <title>Tradisi & Kebudayaan Suku Osing | Banyuwangi Sunrise of Java</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="images/emblem-banyuwangi.svg">
+</head>
+<body>
+
+  <!-- =========================================================================
+       NAVBAR (STICKY & BLUR EFFECT)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Banyuwangi">
+        <img src="images/emblem-banyuwangi.svg" alt="Logo Blambangan" class="brand-emblem">
+        <div class="brand-text">
+          <span class="brand-title">BANYUWANGI</span>
+          <span class="brand-subtitle">The Sunrise of Java</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Utama -->
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="sejarah.html" class="nav-link">Sejarah</a></li>
+          <li><a href="tradisi.html" class="nav-link active">Tradisi & Budaya</a></li>
+          <li><a href="spot-jempolan.html" class="nav-link">Spot Unggulan</a></li>
+          <li><a href="peta.html" class="nav-link">Peta Wilayah</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Pembuat</a></li>
+        </ul>
+      </nav>
+
+      <!-- Aksi Navigasi (Audio Status & Mobile Toggle) -->
+      <div class="nav-actions">
+        <button class="btn-nav-audio" id="navAudioBtn" title="Kendali Musik Latar">
+          <span class="nav-audio-icon">🔈</span>
+          <span class="nav-audio-text">Putar BGM</span>
+        </button>
+        <button class="nav-toggle-btn" id="navToggleBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       PAGE HEADER SECTION
+       ========================================================================= -->
+  <main>
+    <section class="section" style="padding-top: 60px; padding-bottom: 30px;">
+      <div class="container">
+        <div class="section-header">
+          <div class="cultural-badge gold">Kearifan Lokal Wong Osing</div>
+          <h1 class="section-title">Tradisi &amp; Kebudayaan <span class="text-gold-gradient">Otentik Banyuwangi</span></h1>
+          <p class="section-desc">
+            Suku Osing (penduduk asli Banyuwangi) merawat warisan adiluhung nenek moyang melalui tarian sakral, 
+            ritual tolak bala, hingga kenduri kebersamaan yang penuh nuansa magis dan rasa syukur kepada Sang Pencipta.
+          </p>
+          <div class="ornament-divider">
+            <img src="images/gajah-oling.svg" alt="Ornamen Batik Gajah Oling" class="ornament-divider-icon">
+          </div>
+        </div>
+
+        <!-- Filter Kategori Tradisi -->
+        <div class="filter-tabs" role="tablist" aria-label="Filter Kategori Tradisi">
+          <button class="filter-btn active" data-filter="all">Semua Tradisi (5+)</button>
+          <button class="filter-btn" data-filter="seni">Seni Tari & Musik</button>
+          <button class="filter-btn" data-filter="sakral">Ritual Trance Sakral</button>
+          <button class="filter-btn" data-filter="adat">Adat Bersih Desa & Tolak Bala</button>
+        </div>
+
+        <!-- =====================================================================
+             GRID KARTU KEBUDAYAAN OTENTIK
+             ===================================================================== -->
+        <div class="cards-grid">
+
+          <!-- KARTU 1: TARI GANDRUNG -->
+          <article class="tradition-card" data-category="seni">
+            <div class="tradition-thumb-wrap">
+              <img src="images/tradisi-gandrung.svg" alt="Ilustrasi Tari Gandrung Banyuwangi">
+              <span class="tradition-category-badge">Seni Tari Klasik</span>
+            </div>
+            <div class="tradition-content">
+              <h3 class="tradition-title">Tari Gandrung</h3>
+              <p class="tradition-desc">
+                Ikon utama kesenian Banyuwangi. Mulanya merupakan wujud rasa syukur panen raya dan alat perjuangan para ksatria Blambangan. 
+                Kini diakui secara luas dan diangkat ke pentas kolosal "Gandrung Sewu" di pesisir Selat Bali.
+              </p>
+              <div class="tradition-meta">
+                <div class="tradition-meta-item">
+                  <span class="icon">📍</span>
+                  <span><strong>Sebaran:</strong> Seluruh Kabupaten Banyuwangi</span>
+                </div>
+                <div class="tradition-meta-item">
+                  <span class="icon">✨</span>
+                  <span><strong>Ciri Khas:</strong> Mahkota Omprog Emas, Sampur Merah, Kipas</span>
+                </div>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="width: 100%;"
+                  data-modal-target="modal"
+                  data-modal-category="Warisan Budaya Takbenda Dunia"
+                  data-modal-title="Tari Gandrung: Jiwa dan Pesona Estetika Tanah Blambangan"
+                  data-modal-content="<p>Kata 'Gandrung' melambangkan rasa terpesona atau jatuh cinta—awalnya kepada Dewi Sri (dewi kesuburan dan kemakmuran padi). Dalam sejarahnya, penari Gandrung pada era kolonial (Gandrung Marsan) adalah pria yang berkeliling menyanyikan syair perjuangan untuk mengelabui pos penjagaan kompeni Belanda sembari menghimpun bantuan bagi para pejuang di hutan.</p><p>Seiring waktu, Gandrung ditarikan oleh kaum perempuan dengan busana khas mahkota Omprog berhias motif burung merak dan ornamen emas, selendang merah menyala (sampur), kain batik gajah oling, serta kipas tangan yang digerakkan lincah selaras dengan tabuhan rancak kendang kethuk dan biola tradisional.</p>">
+                  📖 Pelajari Filosofi Gandrung
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- KARTU 2: RITUAL SEBLANG OLEHSARI & BAKUNGAN -->
+          <article class="tradition-card" data-category="sakral">
+            <div class="tradition-thumb-wrap">
+              <img src="images/tradisi-seblang.svg" alt="Ilustrasi Ritual Seblang" class="object-top">
+              <span class="tradition-category-badge">Ritual Trance Sakral</span>
+            </div>
+            <div class="tradition-content">
+              <h3 class="tradition-title">Ritual Seblang (Olehsari &amp; Bakungan)</h3>
+              <p class="tradition-desc">
+                Ritual kuno tolak bala di mana penari menari dalam kondisi tidak sadar (trance) karena dirasuki roh leluhur. 
+                Ditarikan oleh gadis belia di Olehsari (setelah Idulfitri) dan wanita lansia di Bakungan (setelah Iduladha).
+              </p>
+              <div class="tradition-meta">
+                <div class="tradition-meta-item">
+                  <span class="icon">📍</span>
+                  <span><strong>Lokasi:</strong> Desa Olehsari & Kelurahan Bakungan</span>
+                </div>
+                <div class="tradition-meta-item">
+                  <span class="icon">🌿</span>
+                  <span><strong>Atribut:</strong> Mahkota Omprog Daun Pisang & Bunga Melati</span>
+                </div>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="width: 100%;"
+                  data-modal-target="modal"
+                  data-modal-category="Upacara Adat Sakral"
+                  data-modal-title="Ritual Seblang: Tarian Mistis Penghubung Jagad Leluhur"
+                  data-modal-content="<p>Ritual Seblang adalah salah satu upacara adat tertua di Jawa Timur yang bertujuan membersihkan desa dari mara bahaya (pagebluk). Terdapat dua variasi Seblang yang unik:</p><ul><li><strong>Seblang Olehsari:</strong> Ditarikan oleh gadis muda yang belum akil balig selama 7 hari berturut-turut pada bulan Syawal. Penari dipilih melalui medium cawan pusaka dan memakai omprog berhias bunga-bunga segar serta daun pisang kepok.</li><li><strong>Seblang Bakungan:</strong> Ditarikan oleh wanita lanjut usia yang telah menopause pada malam hari seminggu setelah Iduladha, diawali dengan pawai obor oncor keliling desa.</li></ul><p>Saat gendhing magis 'Kembang Menur' dan 'Lukinto' dilantunkan sang pawang, penari terpejam menari lincah tanpa henti mengikuti kehendak roh pelindung desa.</p>">
+                  📖 Pelajari Filosofi Seblang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- KARTU 3: BARONG IDER BUMI KEMIREN -->
+          <article class="tradition-card" data-category="adat">
+            <div class="tradition-thumb-wrap">
+              <img src="images/tradisi-barong.svg" alt="Ilustrasi Barong Ider Bumi Kemiren" class="object-upper">
+              <span class="tradition-category-badge">Adat Bersih Desa</span>
+            </div>
+            <div class="tradition-content">
+              <h3 class="tradition-title">Barong Ider Bumi Kemiren</h3>
+              <p class="tradition-desc">
+                Upacara sakral warga Desa Adat Kemiren yang mengarak figur Barong berkepala naga berkeliling desa pada 2 Syawal 
+                sembari menyemburkan api dan melempar koin (sembur uthik-uthik) untuk mengusir wabah dan memohon keselamatan.
+              </p>
+              <div class="tradition-meta">
+                <div class="tradition-meta-item">
+                  <span class="icon">📍</span>
+                  <span><strong>Lokasi:</strong> Desa Adat Osing Kemiren, Glagah</span>
+                </div>
+                <div class="tradition-meta-item">
+                  <span class="icon">📅</span>
+                  <span><strong>Waktu:</strong> Hari kedua Hari Raya Idulfitri (2 Syawal)</span>
+                </div>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="width: 100%;"
+                  data-modal-target="modal"
+                  data-modal-category="Kearifan Tradisi Osing"
+                  data-modal-title="Barong Ider Bumi: Arak-arakan Pelindung Desa Kemiren"
+                  data-modal-content="<p>Tradisi Barong Ider Bumi telah berlangsung sejak tahun 1840-an di Desa Kemiren. Kata 'Ider' berarti berkeliling, sedangkan 'Bumi' adalah tanah tempat berpijak. Ritual ini berawal dari petunjuk gaib sesepuh desa Buyut Cili ketika desa dilanda wabah penyakit ganas.</p><p>Arak-arakan dipimpin oleh tokoh adat yang menaburkan 'Uthik-Uthik' (beras kuning dicampur uang koin dan rempah) di sepanjang rute arak-arakan. Warga desa dan penonton berebut koin tersebut yang diyakini membawa berkah penolak bala. Acara ditutup dengan kenduri massal menyantap Pecel Pitik khas Osing bersama-sama di balai desa.</p>">
+                  📖 Pelajari Barong Ider Bumi
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- KARTU 4: KEBO-KEBOAN ALASMALANG -->
+          <article class="tradition-card" data-category="adat">
+            <div class="tradition-thumb-wrap">
+              <img src="images/tradisi-kebokeboan.svg" alt="Ilustrasi Kebo-keboan Alasmalang">
+              <span class="tradition-category-badge">Ritual Kesuburan Agraris</span>
+            </div>
+            <div class="tradition-content">
+              <h3 class="tradition-title">Tradisi Kebo-keboan Alasmalang</h3>
+              <p class="tradition-desc">
+                Ritual agraris memohon kesuburan tanah dan tolak hama sawah di bulan Sura. Warga pria didandani mirip kerbau bertanduk, 
+                dilumuri jelaga arang hitam, lalu membajak sawah dan berkubang lumpur layaknya kerbau sejati.
+              </p>
+              <div class="tradition-meta">
+                <div class="tradition-meta-item">
+                  <span class="icon">📍</span>
+                  <span><strong>Lokasi:</strong> Desa Alasmalang, Singojuruh</span>
+                </div>
+                <div class="tradition-meta-item">
+                  <span class="icon">🌾</span>
+                  <span><strong>Makna:</strong> Penghormatan Kerbau Sebagai Sahabat Petani</span>
+                </div>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="width: 100%;"
+                  data-modal-target="modal"
+                  data-modal-category="Adat Tradisi Petani"
+                  data-modal-title="Kebo-keboan: Simbolisasi Kekuatan Penopang Pangan Nusantara"
+                  data-modal-content="<p>Kerbau (Kebo) dipandang oleh masyarakat agraris suku Osing sebagai mitra sejati petani dalam mengolah sawah. Ritual Kebo-keboan dilaksanakan setiap bulan Suro penanggalan Jawa di Desa Alasmalang dan Aliyan.</p><p>Warga yang terpilih menjadi 'kerbau manusia' akan dirasuki roh leluhur Buyut Karti, lalu bertingkah laku persis seperti kerbau: makan rumput, menarik kayu bajak singkal, mengendus tanah, hingga berkubang di lumpur sawah desa. Air dan lumpur dari prosesi ini sering diperebutkan oleh petani setempat karena dipercaya menyuburkan bibit padi.</p>">
+                  📖 Pelajari Kebo-keboan
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- KARTU 5: TUMPENG SEWU -->
+          <article class="tradition-card" data-category="adat">
+            <div class="tradition-thumb-wrap">
+              <img src="images/tradisi-tumpengsewu.svg" alt="Ilustrasi Tumpeng Sewu Kemiren">
+              <span class="tradition-category-badge">Kenduri Persaudaraan</span>
+            </div>
+            <div class="tradition-content">
+              <h3 class="tradition-title">Tradisi Tumpeng Sewu</h3>
+              <p class="tradition-desc">
+                Kenduri massal ribuan tumpeng kuning khas Osing di Desa Kemiren setiap awal bulan Dzulhijjah. 
+                Sepanjang jalan desa diterangi ratusan obor oncor bambu saat warga dan tamu duduk bersila makan bersama.
+              </p>
+              <div class="tradition-meta">
+                <div class="tradition-meta-item">
+                  <span class="icon">📍</span>
+                  <span><strong>Lokasi:</strong> Sepanjang Jalan Utama Desa Kemiren</span>
+                </div>
+                <div class="tradition-meta-item">
+                  <span class="icon">🕯️</span>
+                  <span><strong>Suasana:</strong> Diterangi Nyala Obor Oncor Tradisional</span>
+                </div>
+              </div>
+              <div style="margin-top: 18px;">
+                <button class="btn btn-outline" style="width: 100%;"
+                  data-modal-target="modal"
+                  data-modal-category="Kearifan Kuliner & Sosial"
+                  data-modal-title="Tumpeng Sewu: Jamuan Ribuan Tumpeng di Bawah Gemerlap Api Obor"
+                  data-modal-content="<p>Tumpeng Sewu adalah tradisi makan bersama masyarakat Osing Kemiren yang diadakan setiap malam awal bulan Dzulhijjah sebelum Iduladha. Setiap keluarga di desa diwajibkan menyajikan setidaknya satu tumpeng tancap yang diletakkan di depan teras rumah mereka di pinggir jalan raya desa.</p><p>Menu utama tumpeng adalah 'Pecel Pitik'—ayam kampung bakar yang disuwir halus dan dibumbui parutan kelapa muda gurih, terasi, kemiri, serta perasan jeruk limau. Diterangi temaram obor oncor bambu, seluruh warga, tetua adat, hingga wisatawan luar negeri duduk sejajar di atas tikar tanpa sekat kelas sosial untuk berdoa dan bersantap bersama.</p>">
+                  📖 Pelajari Tumpeng Sewu
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         BANNER TRADISI MUSIK: ANGKLUNG DAN GAMELAN OSING
+         ========================================================================= -->
+    <section class="section alt-bg">
+      <div class="container">
+        <div style="background: var(--color-bg-card); border: 1px solid var(--border-gold-subtle); border-radius: var(--radius-lg); padding: 36px; display: grid; grid-template-columns: 1fr 2fr; gap: 32px; align-items: center;">
+          <div style="text-align: center;">
+            <div style="width: 130px; height: 130px; margin: 0 auto; border-radius: 50%; background: rgba(245, 158, 11, 0.15); border: 2px solid var(--color-gold-primary); display: flex; align-items: center; justify-content: center; font-size: 3.5rem;">
+              🎋
+            </div>
+          </div>
+          <div>
+            <div class="cultural-badge">Harmoni Tradisional</div>
+            <h3 style="font-size: 1.6rem; color: var(--color-gold-pale); margin: 8px 0 12px;">Musik Angklung Paglak &amp; Tabuhan Gamelan Osing</h3>
+            <p style="color: var(--color-text-secondary); line-height: 1.7; font-size: 0.95rem; margin-bottom: 16px;">
+              Musik tradisional Banyuwangi memiliki karakter dinamis, cepat, dan menghentak (rancak) yang membedakannya dengan gamelan Jawa Tengah yang anggun mengalun pelan. 
+              Salah satu yang paling unik adalah <em>Angklung Paglak</em>, yaitu ansambel musik bambu yang dimainkan para pemuda di atas gubug panggung bambu setinggi 8–10 meter di tengah sawah saat musim panen padi tiba.
+            </p>
+            <div style="font-size: 0.85rem; color: var(--color-gold-light); font-weight: 600;">
+              Lagu daerah pengiring: <em>"Umbul-Umbul Blambangan"</em>, <em>"Padha Nonton"</em>, dan <em>"Seblang Lukinto"</em>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CALL TO ACTION: BERALIH KE DESTINASI
+         ========================================================================= -->
+    <section class="section">
+      <div class="container" style="text-align: center; max-width: 760px;">
+        <h2 style="font-size: 2rem; margin-bottom: 16px; color: var(--color-gold-pale);">Kagumi Mahakarya Alam Banyuwangi</h2>
+        <p style="color: var(--color-text-secondary); margin-bottom: 30px; font-size: 1.05rem;">
+          Selain tradisi manusianya yang adiluhung, Banyuwangi dianugerahi panorama alam kelas dunia dari puncak kawah vulkanik hingga palung samudra terdalam.
+        </p>
+        <a href="spot-jempolan.html" class="btn btn-primary">
+          <span>🌋 Lihat 5 Spot Wisata Unggulan & Sematan Peta</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <img src="images/emblem-banyuwangi.svg" alt="Emblem Banyuwangi" class="brand-emblem">
+            <div class="brand-text">
+              <span class="brand-title">BANYUWANGI</span>
+              <span class="brand-subtitle">Bumi Blambangan</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Kekayaan tradisi dan kesenian suku Osing: Harmoni spiritualitas, kebersamaan gotong royong, dan rasa syukur kepada semesta.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigasi Halaman</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda Utama</a></li>
+            <li><a href="sejarah.html">Alur Sejarah Blambangan</a></li>
+            <li><a href="tradisi.html">Tradisi Suku Osing</a></li>
+            <li><a href="spot-jempolan.html">Spot Wisata Jempolan</a></li>
+            <li><a href="peta.html">Peta &amp; Batas Wilayah</a></li>
+            <li><a href="profil.html">Profil Pembuat</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Ragam Tradisi</h4>
+          <ul class="footer-links">
+            <li><a href="#">Tari Gandrung Banyuwangi</a></li>
+            <li><a href="#">Seblang Olehsari &amp; Bakungan</a></li>
+            <li><a href="#">Barong Ider Bumi Kemiren</a></li>
+            <li><a href="#">Kebo-keboan Alasmalang</a></li>
+            <li><a href="#">Tumpeng Sewu Kemiren</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Informasi Praktikum</h4>
+          <div class="footer-academic-badge">
+            <strong>Tugas Praktikum Pemrograman Web 1</strong>
+            <p>Pengembang: Yandika Syalom</p>
+            <p style="margin-top: 4px; font-size: 0.78rem; color: #fca5a5;">Afiliasi: Radar Banyuwangi</p>
+            <p style="margin-top: 6px; font-size: 0.78rem; color: var(--color-text-muted);">
+              Fitur Filter Kategori Dinamis dengan CSS Flexbox/Grid dan Modal Interaktif Lore Kebudayaan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>
+        &copy; 2026 <strong>Yandika Syalom, Radar Banyuwangi</strong>. Pelestarian Warisan Budaya Suku Osing.
+      </div>
+      <div>
+        BGM: <em>"Umbul-Umbul Blambangan"</em> (Cipt. Andang C.Y.)
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Interaktivitas Utama -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+
